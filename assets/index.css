@@ -151,6 +151,31 @@
   overflow-wrap: anywhere;
 }
 
+@media (min-width: 1121px){
+  :root{
+    --container: 1240px;
+  }
+
+  .home-hero,
+  .home-content{
+    grid-template-columns: minmax(0, 1fr) 30%;
+    column-gap: 4rem;
+  }
+
+  .portrait-frame{
+    justify-self: center;
+  }
+
+  .hero-intro{
+    max-width: 74ch;
+    text-wrap: balance;
+  }
+
+  .home-sidebar p{
+    max-width: 42ch;
+  }
+}
+
 @media (max-width: 800px){
   .home-hero{
     grid-template-columns: 1fr;
