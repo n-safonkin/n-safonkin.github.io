@@ -1,6 +1,14 @@
 # Papers in reverse-chronological order (newest first).
 # Each entry: title, authors, venue, optional pdf / arxiv / journal, abstract (HTML).
 
+- title: "Products of Rectangular Macdonald Polynomials"
+  authors: "N. Safonkin"
+  venue: "(2026)"
+  pdf: "https://arxiv.org/pdf/2612.47180.pdf"
+  arxiv: "https://arxiv.org/abs/2612.47180"
+  abstract: |
+    <p>We present an explicit formula expanding the product of two Macdonald polynomials indexed by arbitrary rectangles in the Macdonald polynomial basis. The sum runs over the same partitions as in the product of the corresponding rectangular Schur functions, and each coefficient is a product of factors of the form \( 1-q^i t^j \) and their inverses. This settles a special case of Stanley's conjecture for the Macdonald Littlewood–Richardson coefficients, namely when \( \lambda \) and \( \mu \) are of rectangular shape. As an application of our main theorem, we evaluate an integral of Macdonald polynomials, thereby proving Conjecture 3 in the paper \( BC_n \)-symmetric polynomials (2005) by Eric M. Rains.</p>
+
 - title: "Remarks on Stanley's conjecture for Macdonald polynomials"
   authors: "N. Safonkin"
   venue: "(2026)"
